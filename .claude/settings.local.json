@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(pnpm list:*)",
+      "Bash(pnpm add:*)",
+      "Bash(dir)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(npm --version:*)",
+      "Bash(npm install isomorphic-dompurify --save)",
+      "Bash(git init:*)",
+      "Bash(git branch -M main)",
+      "Bash(git remote add origin https://github.com/samulee003/AI-story-a-day.git)",
+      "Bash(git remote set-url origin https://github.com/samulee003/AI-story-a-day.git)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
